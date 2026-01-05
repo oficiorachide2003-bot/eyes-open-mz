@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "VoxSocial - The First Audio-First Social Network",
+  "description": ""
+}
